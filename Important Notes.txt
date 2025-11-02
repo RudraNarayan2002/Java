@@ -1,0 +1,1 @@
+1) Strings: The elements of a String are called characters. The number of characters in a String is called the length, and it can be retrieved with the String
